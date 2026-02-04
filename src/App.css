@@ -1,0 +1,13 @@
+#root {
+  width: 100vw;
+  margin: 0 auto;
+  padding-inline: 2rem;
+
+  text-align: center;
+  max-height: 100vh;
+}
+body{
+  max-height: 100vh;
+  padding: 0;
+}
+
